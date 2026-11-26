@@ -690,6 +690,101 @@ body{background:#f3f6fa}
 .ptur-e-nodes{font-size:11px;color:#667f90;line-height:1.5}
 @media(max-width:960px){.ptur-e-richgrid,.ptur-e-planlinks{grid-template-columns:1fr}.ptur-e-territorypreview{grid-template-columns:repeat(2,minmax(0,1fr))}.ptur-e-photos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.ptur-e-cardtop{padding:16px 17px 10px}.ptur-e-richcard h3,.ptur-e-richcard .ptur-e-desc{padding-left:17px;padding-right:17px}.ptur-e-coverstrip{margin:0 15px 13px;height:104px}.ptur-e-coverstrip img{height:104px}.ptur-e-tags{padding:0 17px 13px}.ptur-e-delivery{margin:0 17px 14px}.ptur-e-actions{padding:0 17px 17px}.ptur-e-plan{align-items:flex-start;flex-direction:column}.ptur-e-photos{grid-template-columns:repeat(2,minmax(0,1fr))}.ptur-e-timeline{grid-template-columns:1fr}.ptur-e-territorypreview{grid-template-columns:1fr 1fr;gap:7px}}
+/* PTUR_MONITORAMENTO_DASHBOARD_20261126 — CSS novo e estritamente isolado */
+#ptur-monitoramento.ptur-monitor{margin:0 0 23px;border-radius:20px;background:#fff;border:1px solid #d9e6ef;box-shadow:0 18px 50px rgba(2,23,56,.08);overflow:hidden}
+.ptur-monitor *{box-sizing:border-box}
+.ptur-monitor-heading{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:25px 29px 24px;color:#fff;background:radial-gradient(circle at 100% -15%,rgba(0,183,215,.22),transparent 34%),linear-gradient(112deg,#021738 0%,#092040 65%,#123c60 100%)}
+.ptur-monitor-eyebrow{display:flex;align-items:center;gap:8px;font:700 10px Montserrat,Arial,sans-serif;letter-spacing:.11em;color:#b8eefa}
+.ptur-monitor-dot{display:inline-block;width:8px;height:8px;background:#00b7d7;border-radius:50%;box-shadow:0 0 0 5px rgba(0,183,215,.15)}
+.ptur-monitor-heading h2{font:700 clamp(22px,2.3vw,30px)/1.22 Montserrat,Arial,sans-serif;letter-spacing:-.035em;margin:10px 0;color:#fff}
+.ptur-monitor-heading p{font:12px/1.7 'Open Sans',Arial,sans-serif;max-width:720px;color:#d8e5ee}
+.ptur-monitor-source{border:1px solid rgba(236,194,3,.36);border-radius:12px;padding:12px 15px;text-align:right;flex-shrink:0;background:rgba(255,255,255,.05)}
+.ptur-monitor-source strong{display:block;color:#ecc203;font:700 10px Montserrat,Arial,sans-serif}
+.ptur-monitor-source span{display:block;color:#d5e6ed;font:10px 'Open Sans',Arial,sans-serif;margin-top:5px}
+.ptur-monitor-content{padding:22px 25px 21px}
+.ptur-monitor-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ptur-monitor-kpi{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;padding:16px 17px;border:1px solid #dce8f0;border-radius:15px;background:linear-gradient(170deg,#fff,#f7fafc)}
+.ptur-monitor-kpi-icon{position:absolute;right:15px;top:14px;font-size:23px;line-height:1;color:#0da8c2;opacity:.9}
+.ptur-monitor-kpi-name{font:700 10px Montserrat,Arial,sans-serif;color:#61778e;letter-spacing:.02em;max-width:calc(100% - 25px)}
+.ptur-monitor-kpi strong{font:700 clamp(22px,2.25vw,31px)/1.2 Montserrat,Arial,sans-serif;letter-spacing:-.05em;color:#092040;margin:4px 0}
+.ptur-monitor-kpi small{font:10px/1.5 'Open Sans',Arial,sans-serif;color:#667d92}
+.ptur-monitor-charts{display:grid;grid-template-columns:1.16fr 1fr;gap:14px;margin-top:15px}
+.ptur-monitor-panel{min-width:0;border:1px solid #dce7f0;border-radius:16px;padding:19px 18px 17px;background:#fff}
+.ptur-monitor-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}
+.ptur-monitor-panel-overline{display:block;color:#008aa5;font:700 9px Montserrat,Arial,sans-serif;letter-spacing:.1em;margin-bottom:8px}
+.ptur-monitor-panel-head h3{color:#092040;font:700 15px/1.35 Montserrat,Arial,sans-serif}
+.ptur-monitor-tag{flex-shrink:0;font:700 9px Montserrat,Arial,sans-serif;color:#0a6b85;background:#e8f8fc;border-radius:999px;padding:8px 10px}
+.ptur-monitor-bars,.ptur-monitor-coverage{display:flex;flex-direction:column;gap:15px}
+.ptur-monitor-bar-row{display:grid;grid-template-columns:minmax(0,1fr) 74px;gap:5px 12px;align-items:center}
+.ptur-monitor-bar-row button{border:none;background:transparent;cursor:pointer;padding:0;text-align:left;font:700 11px Montserrat,Arial,sans-serif;color:#123e59;min-width:0}
+.ptur-monitor-bar-row button:hover{text-decoration:underline;text-decoration-color:#00b7d7}
+.ptur-monitor-bar-num{font:700 12px Montserrat,Arial,sans-serif;color:#092040;text-align:right;font-variant-numeric:tabular-nums}
+.ptur-monitor-track{grid-column:1/-1;height:9px;overflow:hidden;background:#e9eff4;border-radius:99px}
+.ptur-monitor-fill{height:100%;background:linear-gradient(90deg,#009bc1,#00b7d7);border-radius:99px;width:0;transition:width .4s ease}
+.ptur-monitor-fill.is-yellow{background:linear-gradient(90deg,#c7a400,#ecc203)}
+.ptur-monitor-fill.is-green{background:linear-gradient(90deg,#247e66,#3da78b)}
+.ptur-monitor-panel-foot{font:10px/1.55 'Open Sans',Arial,sans-serif;color:#76899b;margin-top:15px}
+.ptur-monitor-cover-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:center}
+.ptur-monitor-cover-label{color:#173d59;font:700 10.5px Montserrat,Arial,sans-serif;line-height:1.45}
+.ptur-monitor-cover-stat{font:700 12px Montserrat,Arial,sans-serif;color:#092040;font-variant-numeric:tabular-nums}
+.ptur-monitor-cover-sub{grid-column:1/-1;font:10px/1.5 'Open Sans',Arial,sans-serif;color:#72869a}
+.ptur-monitor-cover-row .ptur-monitor-track{height:8px}
+.ptur-monitor-mini{margin-top:15px;padding:12px 13px;border:1px solid #d8edf4;border-radius:11px;background:#f1fafd;color:#305f76;font:11px/1.6 'Open Sans',Arial,sans-serif}
+.ptur-monitor-endrow{display:flex;gap:16px;justify-content:space-between;align-items:center;margin-top:16px}
+.ptur-monitor-evidence-note{display:flex;align-items:flex-start;gap:9px;color:#5a7286;font:10.5px/1.65 'Open Sans',Arial,sans-serif;max-width:830px}
+.ptur-monitor-evidence-note>span:first-child{color:#009abc;font-size:17px;line-height:1.1}
+.ptur-monitor-all{border:0;background:#092040;color:#ecc203;cursor:pointer;flex-shrink:0;border-radius:10px;min-height:41px;padding:10px 14px;font:700 10.5px Montserrat,Arial,sans-serif;white-space:nowrap;transition:background .16s}
+.ptur-monitor-all:hover{background:#13496c}
+.ptur-monitor-all span{font-size:15px;margin-left:5px}
+.ptur-monitor-loading,.ptur-monitor-error{font:11px/1.6 'Open Sans',Arial,sans-serif;color:#677f93}
+.ptur-monitor-error{margin-top:10px;color:#845a16}
+@media(max-width:950px){.ptur-monitor-heading{padding:23px 22px}.ptur-monitor-content{padding:18px}.ptur-monitor-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ptur-monitor-charts{grid-template-columns:1fr}}
+@media(max-width:650px){#ptur-monitoramento.ptur-monitor{border-radius:16px;margin-bottom:17px}.ptur-monitor-heading{display:block;padding:22px 18px}.ptur-monitor-heading h2{font-size:23px;line-height:1.17}.ptur-monitor-heading p{font-size:11.5px}.ptur-monitor-source{margin-top:16px;text-align:left;display:inline-block}.ptur-monitor-content{padding:13px}.ptur-monitor-kpis{gap:9px}.ptur-monitor-kpi{padding:13px;min-height:117px}.ptur-monitor-kpi-name{font-size:9.5px}.ptur-monitor-kpi strong{font-size:24px}.ptur-monitor-panel{padding:15px 13px}.ptur-monitor-panel-head{display:block}.ptur-monitor-panel-head h3{font-size:14px;margin-bottom:8px}.ptur-monitor-tag{display:inline-block}.ptur-monitor-endrow{display:block}.ptur-monitor-all{display:block;width:100%;margin-top:14px}.ptur-monitor-charts{gap:10px;margin-top:11px}}
+@media(prefers-reduced-motion:reduce){.ptur-monitor-fill{transition:none}}
+/* /PTUR_MONITORAMENTO_DASHBOARD_20261126 *//* PTUR_CVL_12462_2026_ADICAO: estilos isolados, não afetam as telas existentes */
+#ptur-cvl-12462.ptur-cvl{margin:21px 0 14px;padding:23px;border:1px solid #d4e4ef;border-radius:18px;background:linear-gradient(160deg,#fbfdff,#f3f9fc);color:#092040;box-shadow:0 10px 26px rgba(9,32,64,.035)}
+.ptur-cvl *{box-sizing:border-box}
+.ptur-cvl-header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:19px}
+.ptur-cvl-eyebrow{font:700 10px Montserrat,Arial,sans-serif;letter-spacing:.10em;color:#0282a3}
+.ptur-cvl-header h3{margin:7px 0 8px;color:#092040;font:700 19px/1.35 Montserrat,Arial,sans-serif;letter-spacing:-.02em}
+.ptur-cvl-header p{max-width:770px;color:#57748a;font:11px/1.7 'Open Sans',Arial,sans-serif}
+.ptur-cvl-source{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;white-space:nowrap;color:#092040;background:white;border:1px solid #c2d9e8;border-radius:11px;padding:11px 13px;text-decoration:none;font:700 10px Montserrat,Arial,sans-serif}
+.ptur-cvl-source:hover{border-color:#00b7d7;background:#effbfe}
+.ptur-cvl-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.ptur-cvl-metric{min-width:0;background:#fff;padding:16px;border:1px solid #dbe7f0;border-radius:13px;box-shadow:0 5px 14px rgba(2,23,56,.025)}
+.ptur-cvl-metric>span{display:block;color:#567890;font:700 9.5px/1.5 Montserrat,Arial,sans-serif;letter-spacing:.04em;min-height:29px}
+.ptur-cvl-metric>strong{display:block;color:#092040;font:700 clamp(24px,2.6vw,31px)/1.25 Montserrat,Arial,sans-serif;letter-spacing:-.04em;margin:8px 0}
+.ptur-cvl-metric>strong small{font:700 12px Montserrat,Arial,sans-serif;letter-spacing:0;color:#668196}
+.ptur-cvl-metric p{color:#688095;font:10px/1.65 'Open Sans',Arial,sans-serif;margin:10px 0 0}
+.ptur-cvl-meter{height:7px;overflow:hidden;border-radius:99px;background:#e8eff4;margin-top:10px}
+.ptur-cvl-meter span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#007f9e,#00b7d7)}
+.ptur-cvl-extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.ptur-cvl-extras>div{padding:13px 15px;background:#f8fbfe;border:1px solid #dfeaf2;border-radius:12px;min-width:0}
+.ptur-cvl-extras strong{display:block;color:#153c59;font:700 10px Montserrat,Arial,sans-serif;margin-bottom:6px}
+.ptur-cvl-extras span{display:block;color:#5d758b;font:10px/1.6 'Open Sans',Arial,sans-serif}
+.ptur-cvl-extras .ptur-cvl-meter{margin-top:8px}
+.ptur-cvl-interpretacao{margin-top:15px;padding:13px 15px;border-left:3px solid #00b7d7;background:#e9f8fc;border-radius:8px;color:#365a70;font:11px/1.7 'Open Sans',Arial,sans-serif}
+.ptur-cvl-ref{margin:12px 2px 0;color:#758b9c;font:10px/1.5 'Open Sans',Arial,sans-serif}
+.ptur-cvl-inline-stats{display:flex;gap:.55rem;align-items:baseline;flex-wrap:wrap;margin:.2rem 0 .1rem}
+.ptur-cvl-inline-stats b{font:700 16px/1 Montserrat,Arial,sans-serif;color:#092040}
+.ptur-cvl-inline-stats small{font:700 10px/1 Montserrat,Arial,sans-serif;color:#678298;margin-right:.25rem}
+.ptur-cvl-double{display:flex;flex-direction:column;gap:.45rem}
+.ptur-cvl-mini-pills{display:flex;gap:.38rem;flex-wrap:wrap;margin-top:.1rem}
+.ptur-cvl-mini-pills em{font-style:normal;background:#e8f8fc;color:#0f5f7b;border-radius:999px;padding:.28rem .55rem;font:700 9px/1.2 Montserrat,Arial,sans-serif;letter-spacing:.03em}
+.ptur-cvl-mini-dashboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.ptur-cvl-mini-dashboard article{padding:14px 15px;background:linear-gradient(180deg,#fff,#f7fbfe);border:1px solid #dfeaf2;border-radius:13px;box-shadow:0 5px 14px rgba(2,23,56,.025)}
+.ptur-cvl-mini-dashboard span{display:block;color:#0c8aa7;font:700 9.5px/1.5 Montserrat,Arial,sans-serif;letter-spacing:.05em;margin-bottom:6px}
+.ptur-cvl-mini-dashboard strong{display:block;color:#092040;font:700 15px/1.4 Montserrat,Arial,sans-serif;margin-bottom:4px}
+.ptur-cvl-mini-dashboard small{display:block;color:#667f94;font:10px/1.6 'Open Sans',Arial,sans-serif}
+.ptur-cvl-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.ptur-cvl-actions button{appearance:none;border:1px solid #cddfed;background:#0b2e59;color:#fff;border-radius:12px;padding:11px 14px;cursor:pointer;font:700 10px Montserrat,Arial,sans-serif;box-shadow:0 8px 18px rgba(11,46,89,.12)}
+.ptur-cvl-actions button:hover{transform:translateY(-1px);background:#123d73}
+
+@media(max-width:950px){.ptur-cvl-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.ptur-cvl-extras{grid-template-columns:1fr}.ptur-cvl-mini-dashboard{grid-template-columns:1fr}.ptur-cvl-header{flex-direction:column;gap:13px}}
+@media(max-width:550px){#ptur-cvl-12462.ptur-cvl{padding:16px 13px;border-radius:15px}.ptur-cvl-header h3{font-size:17px}.ptur-cvl-metrics{gap:8px}.ptur-cvl-metric{padding:12px}.ptur-cvl-metric>strong{font-size:24px}.ptur-cvl-metric>span{font-size:9px;min-height:37px}.ptur-cvl-source{width:100%;justify-content:center}.ptur-cvl-actions{flex-direction:column}.ptur-cvl-actions button{width:100%}}
+/* /PTUR_CVL_12462_2026_ADICAO */
+
+
 </style>
 </head>
 
@@ -733,6 +828,123 @@ body{background:#f3f6fa}
 
 <main class="wrap">
   <section class="vw on" id="vw-dashboard">
+<!-- PTUR_MONITORAMENTO_DASHBOARD_20261126: seção adicional e isolada, sem alterar telas legadas -->
+<section id="ptur-monitoramento" class="ptur-monitor" aria-labelledby="ptur-monitor-titulo">
+  <div class="ptur-monitor-heading">
+    <div class="ptur-monitor-heading-copy">
+      <span class="ptur-monitor-eyebrow"><span class="ptur-monitor-dot" aria-hidden="true"></span> CENTRAL DE DADOS · MONITORAMENTO DOCUMENTAL</span>
+      <h2 id="ptur-monitor-titulo">Visão executiva das evidências</h2>
+      <p>Indicadores rápidos, cobertura das entregas e distribuição dos registros já localizados — com acesso direto às galerias e aos documentos de cada meta.</p>
+    </div>
+    <div class="ptur-monitor-source"><strong>Fonte: inventário indexado</strong><span>Base documental de novembro/2026</span></div>
+  </div>
+  <div class="ptur-monitor-content">
+    <div class="ptur-monitor-kpis" aria-live="polite">
+      <div class="ptur-monitor-kpi"><span class="ptur-monitor-kpi-icon" aria-hidden="true">▦</span><span class="ptur-monitor-kpi-name">Arquivos no inventário</span><strong id="ptur-monitor-total">—</strong><small>Referências únicas catalogadas</small></div>
+      <div class="ptur-monitor-kpi"><span class="ptur-monitor-kpi-icon" aria-hidden="true">▧</span><span class="ptur-monitor-kpi-name">Imagens indexadas</span><strong id="ptur-monitor-fotos">—</strong><small>Fotografias e peças visuais</small></div>
+      <div class="ptur-monitor-kpi"><span class="ptur-monitor-kpi-icon" aria-hidden="true">▷</span><span class="ptur-monitor-kpi-name">Vídeos</span><strong id="ptur-monitor-videos">—</strong><small>Registros audiovisuais vinculados</small></div>
+      <div class="ptur-monitor-kpi"><span class="ptur-monitor-kpi-icon" aria-hidden="true">▤</span><span class="ptur-monitor-kpi-name">Documentos</span><strong id="ptur-monitor-docs">—</strong><small>PDFs e arquivos documentais</small></div>
+    </div>
+    <div class="ptur-monitor-charts">
+      <section class="ptur-monitor-panel" aria-labelledby="ptur-monitor-frentes-titulo">
+        <header class="ptur-monitor-panel-head"><div><span class="ptur-monitor-panel-overline">DISTRIBUIÇÃO DE IMAGENS</span><h3 id="ptur-monitor-frentes-titulo">Evidências por frente do projeto</h3></div><span class="ptur-monitor-tag">Acervo fotográfico</span></header>
+        <div id="ptur-monitor-frentes" class="ptur-monitor-bars" aria-live="polite"><p class="ptur-monitor-loading">Conferindo categorias do catálogo…</p></div>
+        <p class="ptur-monitor-panel-foot">Cada barra representa <strong>arquivos de imagem localizados</strong>, não execução física de uma meta.</p>
+      </section>
+      <section class="ptur-monitor-panel" aria-labelledby="ptur-monitor-cobertura-titulo">
+        <header class="ptur-monitor-panel-head"><div><span class="ptur-monitor-panel-overline">PRODUTOS E COBERTURA DOCUMENTAL</span><h3 id="ptur-monitor-cobertura-titulo">Entregas com arquivo localizado</h3></div><span class="ptur-monitor-tag">8 territórios</span></header>
+        <div id="ptur-monitor-cobertura" class="ptur-monitor-coverage" aria-live="polite"><p class="ptur-monitor-loading">Lendo as entregas indexadas…</p></div>
+        <div class="ptur-monitor-mini" id="ptur-monitor-mini"></div>
+      </section>
+    </div>
+    <!-- PTUR_EXEC_SUMMARY_20261126: quadro executivo premium, adicionado sem alterar as demais áreas do sistema -->
+    <section id="ptur-cvl-12462" class="ptur-cvl" aria-labelledby="ptur-cvl-heading">
+      <header class="ptur-cvl-header">
+        <div>
+          <span class="ptur-cvl-eyebrow">MONITORAMENTO E DASHBOARDS · LEITURA RÁPIDA</span>
+          <h3 id="ptur-cvl-heading">Resumo executivo da execução monitorada</h3>
+          <p>Números-chave, cobertura das entregas e painéis de leitura rápida para apoiar a conferência técnica. Esta camada resume indicadores e direciona a consulta das evidências completas dentro de cada meta.</p>
+        </div>
+        <button class="ptur-cvl-source" type="button" onclick="pturMetaNav('meta-directory')" aria-label="Abrir metas e evidências">Abrir metas e evidências <span aria-hidden="true">→</span></button>
+      </header>
+      <div class="ptur-cvl-metrics">
+        <article class="ptur-cvl-metric">
+          <span>MAPEAMENTOS TERRITORIAIS</span>
+          <strong>8 <small>de 8</small></strong>
+          <div class="ptur-cvl-meter" role="img" aria-label="8 de 8 mapeamentos territoriais, 100 por cento"><span style="width:100%"></span></div>
+          <p>100% da cobertura prevista · 1.214 registros operacionais · 1.190 iniciativas distintas</p>
+        </article>
+        <article class="ptur-cvl-metric">
+          <span>DIAGNÓSTICOS SOCIOTERRITORIAIS</span>
+          <strong>1.220</strong>
+          <div class="ptur-cvl-inline-stats"><b>978</b><small>presenciais</small><b>242</b><small>remotos</small></div>
+          <p>Questionários aplicados e 8 cadernos diagnósticos organizados por território</p>
+        </article>
+        <article class="ptur-cvl-metric">
+          <span>AGENTES TERRITORIAIS</span>
+          <strong>400 <small>selecionados</small></strong>
+          <div class="ptur-cvl-meter" role="img" aria-label="400 de 400 agentes selecionados, 100 por cento"><span style="width:100%"></span></div>
+          <p>100% das vagas previstas, com trilha formativa e acompanhamento documental</p>
+        </article>
+        <article class="ptur-cvl-metric">
+          <span>SEMINÁRIOS TERRITORIAIS</span>
+          <strong>5 <small>de 16</small></strong>
+          <div class="ptur-cvl-meter" role="img" aria-label="5 de 16 seminários, 31 vírgula 25 por cento"><span style="width:31.25%"></span></div>
+          <p>31,25% da programação total, com galerias abertas por território e data</p>
+        </article>
+      </div>
+      <div class="ptur-cvl-extras">
+        <div>
+          <strong>Bolsas — setembro</strong>
+          <span>394 de 400 · 98,50%</span>
+          <div class="ptur-cvl-meter" aria-hidden="true"><span style="width:98.5%"></span></div>
+        </div>
+        <div>
+          <strong>Bolsas — outubro</strong>
+          <span>378 de 400 · 94,50%</span>
+          <div class="ptur-cvl-meter" aria-hidden="true"><span style="width:94.5%"></span></div>
+        </div>
+        <div class="ptur-cvl-double">
+          <strong>Ativos turísticos mapeados</strong>
+          <span><b>136</b> com atuação declarada · <b>199</b> iniciativas com potencial declarado</span>
+          <div class="ptur-cvl-mini-pills"><em>Diagnóstico</em><em>Mapeamento</em><em>Potencial</em></div>
+        </div>
+      </div>
+      <div class="ptur-cvl-mini-dashboard" aria-label="Leitura complementar dos indicadores">
+        <article>
+          <span>ENTREGAS-CHAVE</span>
+          <strong>8 cadernos diagnósticos</strong>
+          <small>+ 8 cadernos pedagógicos territoriais</small>
+        </article>
+        <article>
+          <span>EVIDÊNCIAS VISUAIS</span>
+          <strong>541 fotos de seminários</strong>
+          <small>galerias abertas dentro da meta M07</small>
+        </article>
+        <article>
+          <span>ACESSO RÁPIDO</span>
+          <strong>Diagnóstico, mapeamento e formação</strong>
+          <small>cada número leva à meta correspondente no sistema</small>
+        </article>
+      </div>
+      <div class="ptur-cvl-interpretacao" role="note"><strong>Leitura técnica:</strong> esta seção apresenta um <strong>painel sintético para leitura rápida</strong>. Os indicadores resumem números monitorados e <strong>não substituem</strong> a verificação das galerias, documentos originais, listas, vídeos e materiais vinculados em cada meta.</div>
+      <div class="ptur-cvl-actions">
+        <button type="button" onclick="pturMetaOpen('M01')">Ver meta de diagnósticos</button>
+        <button type="button" onclick="pturMetaOpen('M02')">Ver meta de mapeamento</button>
+        <button type="button" onclick="pturMetaOpen('M03')">Ver formação e cadernos</button>
+        <button type="button" onclick="pturMetaOpen('M07')">Ver seminários</button>
+      </div>
+    </section>
+    <!-- /PTUR_EXEC_SUMMARY_20261126 -->
+    <div class="ptur-monitor-endrow">
+      <div class="ptur-monitor-evidence-note"><span aria-hidden="true">ⓘ</span><span><strong>Critério de leitura:</strong> os números demonstram arquivos encontrados e associados. Não representam atesto, homologação ou percentual de execução física. Consulte cada meta para verificar os documentos originais e eventuais pendências.</span></div>
+      <button class="ptur-monitor-all" type="button" onclick="pturMetaNav('meta-directory')">Consultar metas e entregas <span aria-hidden="true">→</span></button>
+    </div>
+    <p class="ptur-monitor-error" id="ptur-monitor-error" role="status" hidden></p>
+  </div>
+</section>
+<!-- /PTUR_MONITORAMENTO_DASHBOARD_20261126 -->
+
 <div class="v2-hero"><div class="v2-eyebrow">PROSPERA TURISMO · PAINEL EXECUTIVO DE EVIDÊNCIAS</div>
 <h1>Metas, entregas e acervos organizados para conferência técnica.</h1>
 <p>Uma experiência institucional, clara e navegável para localizar cadernos, galerias, vídeos, materiais de comunicação e documentos originais por meta, entrega, território e ação — sem perder o contexto de cada comprovação.</p>
@@ -3088,5 +3300,67 @@ V.pturMetaRefreshHome=function(){baseHome();var el=document.getElementById('v2-o
 };
 })();
 </script>
+<script id="ptur-monitor-script">
+/* PTUR_MONITORAMENTO_DASHBOARD_20261126 — dados do catálogo já utilizado pelo Index. */
+(function(){
+  'use strict';
+  function fmt(n){return Number(n||0).toLocaleString('pt-BR')}
+  function text(id,txt){var el=document.getElementById(id);if(el)el.textContent=txt}
+  function uniqueFiles(doc){
+    var rows=doc&&Array.isArray(doc.fotos)?doc.fotos:[],seen=new Set();
+    return rows.filter(function(f){if(!f||!f.id||seen.has(f.id))return false;seen.add(f.id);return true});
+  }
+  function classe(f){var m=String(f.mime||'');if(f.classe==='imagem'||m.indexOf('image/')===0)return 'imagem';if(f.classe==='video'||m.indexOf('video/')===0)return 'video';return 'documento'}
+  function count(rows,categoria,classeDesejada){return rows.filter(function(f){return f.categoria===categoria&&(!classeDesejada||classe(f)===classeDesejada)}).length}
+  function createBars(rows){
+    var el=document.getElementById('ptur-monitor-frentes');if(!el)return;
+    var groups=[
+      ['Mapeamento territorial',count(rows,'Mapeamento','imagem'),'M02',''],
+      ['Seminários territoriais',count(rows,'Seminário','imagem'),'M07','is-yellow'],
+      ['Diagnósticos de campo',count(rows,'Diagnóstico','imagem'),'M01','is-green'],
+      ['Encontros da equipe',count(rows,'Treinamento','imagem'),'','']
+    ];
+    var max=Math.max(1,...groups.map(function(g){return g[1]}));
+    el.innerHTML=groups.map(function(g){
+      var width=g[1]?Math.max(3,100*g[1]/max):0;
+      var target=g[2]?"pturMetaOpen('"+g[2]+"')":"pturMetaNav('team-support')";
+      return '<div class="ptur-monitor-bar-row"><button type="button" onclick="'+target+'" aria-label="Abrir evidências de '+g[0]+'">'+g[0]+' <span aria-hidden="true">↗</span></button><span class="ptur-monitor-bar-num">'+fmt(g[1])+'</span><div class="ptur-monitor-track" role="img" aria-label="'+g[0]+': '+fmt(g[1])+' imagens"><div class="ptur-monitor-fill '+g[3]+'" style="width:'+width.toFixed(2)+'%"></div></div></div>';
+    }).join('');
+  }
+  function createCoverage(rows){
+    var el=document.getElementById('ptur-monitor-cobertura');if(!el)return;
+    var sem=new Set(rows.filter(function(f){return f.categoria==='Seminário'&&classe(f)==='imagem'&&f.territorio}).map(function(f){return f.territorio}));
+    var diag=count(rows,'Cadernos de diagnóstico socioterritorial','documento');
+    var ped=count(rows,'Cadernos pedagógicos','documento');
+    var groups=[
+      ['Cadernos de diagnóstico',diag,8,'PDFs territoriais localizados'],
+      ['Cadernos pedagógicos',ped,8,'PDFs territoriais localizados'],
+      ['Seminários com fotografias',sem.size,8,'Territórios com registro fotográfico']
+    ];
+    el.innerHTML=groups.map(function(g){
+      var pct=Math.max(0,Math.min(100,Math.round(g[1]/g[2]*100)));
+      return '<div class="ptur-monitor-cover-row"><span class="ptur-monitor-cover-label">'+g[0]+'</span><span class="ptur-monitor-cover-stat">'+fmt(g[1])+' / '+g[2]+'</span><span class="ptur-monitor-cover-sub">'+g[3]+'</span><div class="ptur-monitor-track" role="img" aria-label="'+g[0]+': '+g[1]+' de '+g[2]+' com arquivos localizados"><div class="ptur-monitor-fill '+(g[0].indexOf('Seminários')===0?'is-yellow':'is-green')+'" style="width:'+pct+'%"></div></div></div>';
+    }).join('');
+    text('ptur-monitor-mini',fmt(count(rows,'Governança pedagógica','imagem'))+' fotografias da reunião de alinhamento pedagógico no inventário. Consulte a seção de apoio técnico para abrir os arquivos.');
+  }
+  function render(doc){
+    var rows=uniqueFiles(doc),error=document.getElementById('ptur-monitor-error');
+    if(!rows.length){if(error){error.hidden=false;error.textContent='O catálogo de evidências não foi carregado. Os indicadores não serão estimados; consulte as metas e o Drive.'}return}
+    var images=rows.filter(function(f){return classe(f)==='imagem'}).length;
+    var videos=rows.filter(function(f){return classe(f)==='video'}).length;
+    text('ptur-monitor-total',fmt(rows.length));text('ptur-monitor-fotos',fmt(images));
+    text('ptur-monitor-videos',fmt(videos));text('ptur-monitor-docs',fmt(rows.length-images-videos));
+    createBars(rows);createCoverage(rows);
+    if(error)error.hidden=true;
+  }
+  function init(){
+    if(typeof pturIniciarGaleria==='function'){
+      Promise.resolve(pturIniciarGaleria()).then(function(doc){render(doc||window.PTUR_GALLERY_DATA)}).catch(function(){render(null)})
+    } else {render(typeof PTUR_GALLERY_DATA!=='undefined'?PTUR_GALLERY_DATA:null)}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+
 </body>
 </html>
